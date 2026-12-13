@@ -11,13 +11,13 @@
   <strong>Goal:</strong> +5 problems everyday
 </p>
 
-![LeetCode](https://img.shields.io/badge/LeetCode-440%20Solved-ffa116?style=flat&logo=leetcode&logoColor=white) ![Easy](https://img.shields.io/badge/Easy-241-brightgreen?style=flat) ![Medium](https://img.shields.io/badge/Medium-180-orange?style=flat) ![Hard](https://img.shields.io/badge/Hard-19-red?style=flat)
+![LeetCode](https://img.shields.io/badge/LeetCode-441%20Solved-ffa116?style=flat&logo=leetcode&logoColor=white) ![Easy](https://img.shields.io/badge/Easy-242-brightgreen?style=flat) ![Medium](https://img.shields.io/badge/Medium-180-orange?style=flat) ![Hard](https://img.shields.io/badge/Hard-19-red?style=flat)
 
 ---
 
 ## 🧠 About This Repository
 
-> 📊 **Stats:** 643 solved | 66% acceptance rate
+> 📊 **Stats:** 644 solved | 64% acceptance rate
 
 This repository contains my solutions to **LeetCode** problems.  
 I use this space to strengthen my understanding of:
@@ -35,10 +35,10 @@ Every solution reflects my effort to move from brute-force thinking to optimized
 
 | Difficulty |  Solved |
 |------------|--------|
-| 🟢 Easy    | 241 |
+| 🟢 Easy    | 242 |
 | 🟡 Medium  | 180 |
 | 🔴 Hard    | 19 |
-| **Total**  | 440 |
+| **Total**  | 441 |
 
 ---
 
