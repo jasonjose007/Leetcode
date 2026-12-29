@@ -11,13 +11,13 @@
   <strong>Goal:</strong> +5 problems everyday
 </p>
 
-![LeetCode](https://img.shields.io/badge/LeetCode-528%20Solved-ffa116?style=flat&logo=leetcode&logoColor=white) ![Easy](https://img.shields.io/badge/Easy-293-brightgreen?style=flat) ![Medium](https://img.shields.io/badge/Medium-213-orange?style=flat) ![Hard](https://img.shields.io/badge/Hard-22-red?style=flat)
+![LeetCode](https://img.shields.io/badge/LeetCode-529%20Solved-ffa116?style=flat&logo=leetcode&logoColor=white) ![Easy](https://img.shields.io/badge/Easy-293-brightgreen?style=flat) ![Medium](https://img.shields.io/badge/Medium-213-orange?style=flat) ![Hard](https://img.shields.io/badge/Hard-23-red?style=flat)
 
 ---
 
 ## 🧠 About This Repository
 
-> 📊 **Stats:** 984 solved | 71% acceptance rate
+> 📊 **Stats:** 986 solved | 71% acceptance rate
 
 This repository contains my solutions to **LeetCode** problems.  
 I use this space to strengthen my understanding of:
@@ -37,8 +37,8 @@ Every solution reflects my effort to move from brute-force thinking to optimized
 |------------|--------|
 | 🟢 Easy    | 293 |
 | 🟡 Medium  | 213 |
-| 🔴 Hard    | 22 |
-| **Total**  | 528 |
+| 🔴 Hard    | 23 |
+| **Total**  | 529 |
 
 ---
 
